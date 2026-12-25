@@ -52,3 +52,7 @@ Q waypoint to quest · H help · P pause · N sound.
 ## Run
 Open `game/index.html` in a desktop browser. Or build the dossier:
 `MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts`
+[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/jiuyi7997/aurelia-sunken-crown/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/jiuyi7997/aurelia-sunken-crown/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+
